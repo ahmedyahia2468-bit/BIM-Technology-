@@ -1,0 +1,176 @@
+/* ================================================
+   RESET
+   بنمسح الـ margin والـ padding الافتراضي من المتصفح
+   وبنضيف box-sizing عشان الـ padding ميكسرش الـ width
+================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================================================
+   BODY
+   كان: background اتكتب مرتين — التانية بتلغي الأولى
+   بقى: واحدة بس هي الصورة
+   كان: height: 100vh — بيقطع المحتوى لو أطول من الشاشة
+   بقى: min-height: 100vh — الصفحة تكبر مع المحتوى
+   كان: fonts متعددة في كل class
+   بقى: font واحد هنا وكل العناصر ترثه تلقائياً
+================================================ */
+body {
+    background-image: url(BIM_Dashboard_Colors.pptx\ \ -\ \ Repaired.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+/* ================================================
+   HEADER
+   مش اتغير كتير — كان شغال كويس
+================================================ */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+
+/* ================================================
+   LOGO
+   كان: class="s" — اسم مش بيوضح حاجة
+   بقى: class="logo"
+   كان: font-family اتكتبت تاني هنا وهي نفس بتاعة الـ body — تكرار مش لازم
+   بقى: حذفنا font-family لأنها هتتوارث من body
+================================================ */
+.logo {
+    font-size: 30px;
+    text-transform: uppercase;
+    padding: 10px;
+}
+
+/* ================================================
+   NAV LINKS
+================================================ */
+header ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+}
+
+/* 
+    كان: li a بيأثر على كل links جوا أي li في الصفحة
+    بقى: header ul a — محدد بالـ header بس
+*/
+header ul a {
+    text-decoration: none;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 15px;
+}
+
+header ul a:hover,
+.active {
+    background-color: #fff;
+    color: #000;
+}
+
+/* ================================================
+   PAGE TITLE
+   كان: class="b" — مش واضح
+   بقى: class="page-title"
+================================================ */
+.page-title {
+    color: #ddbfbf;
+    padding: 30px;
+    font-size: 35px;
+}
+
+/* ================================================
+   CARDS CONTAINER
+   ده جديد — مش كان موجود
+   السبب: عشان نرتب الـ cards في grid
+   grid-template-columns: بتقول اعمل عمودين متساويين
+   gap: المسافة بين الـ cards
+================================================ */
+.cards-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px 30px;
+}
+
+/* ================================================
+   CARD
+   ده جديد كمان
+   كل section دلوقتي بقت "صندوق" بحدود واضحة
+   border-left: الخط الجانبي اللي بيعمل visual accent
+================================================ */
+.card {
+    background-color: rgba(0, 0, 0, 0.45);
+    border-left: 3px solid #4bd3bc;
+    /* border-right: 3px solid #4bd3bc; */
+    border-radius: 8px;
+    padding: 24px;
+
+}
+/* ✅ زود السطور دي بعدها مباشرة */
+.card:hover {
+    background-color: rgba(75, 211, 188, 0.1);
+    border-left-color: #fff;
+    cursor: pointer;
+    scale: calc(1.02);
+}
+
+/* ================================================
+   CARD TITLE
+   كان: class="c" على <li> جوا <ol>
+   بقى: class="card-title" على <h3>
+   كان: font-family اتكررت — بقى بيتوارث من body
+================================================ */
+.card-title {
+    color: #4bd3bc;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* ================================================
+   CARD DESCRIPTION
+   كان: class="d"
+   بقى: class="card-desc"
+   كان: font-size: 25px — كبير أوي للـ body text
+   بقى: 15px — أنسب للقراءة
+================================================ */
+.card-desc {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #c8d8f0;
+    margin-bottom: 16px;
+}
+
+/* ================================================
+   CARD LINK
+   كان: selector "a" عام — بيأثر على كل links في الصفحة
+   بقى: class="card-link" — بيأثر على الـ links دي بس
+   كان: padding: 50px — كبير جداً وبيكسر الـ layout
+   بقى: padding مناسب
+================================================ */
+.card-link {
+    display: inline-block;
+    color: #4bd3bc;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(75, 211, 188, 0.4);
+    padding-bottom: 2px;
+}
+
+.card-link:hover {
+    border-bottom-color: #4bd3bc;
+}
+/* .card :hover {
+    background-color:red;
+    color: #c78888;
+} */

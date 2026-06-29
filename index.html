@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIM Unit - BIM Technology</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <!-- 
+            كان: class="s"
+            بقى: class="logo"
+            السبب: الاسم لازم يوصف وظيفة العنصر مش حرف عشوائي
+        -->
+        <h2 class="logo">redcon construction</h2>
+
+        <ul>
+            <li><a href="https://app.powerbi.com/..." target="_blank" class="active">Home</a></li>
+            <li><a href="https://app.powerbi.com/..." target="_blank">Technology</a></li>
+            <li><a href="https://app.powerbi.com/..." target="_blank">About</a></li>
+            <li><a href="https://app.powerbi.com/..." target="_blank">Contact</a></li>
+        </ul>
+    </header>
+
+    <!-- 
+        كان: class="b"
+        بقى: class="page-title"
+        السبب: نفس السبب — الاسم لازم يوضح إن دي العنوان الرئيسي للصفحة
+    -->
+    <h2 class="page-title">Engineering Commercial Integration</h2>
+
+    <!-- 
+        كان: <ol> وجواه <p> و<a> مباشرة — ده HTML غلط
+        بقى: كل section div مستقلة باسم card
+        السبب: الـ <ol> مينفعش يحتوي غير <li> مباشرة
+        الـ div بتخليك تتحكم في شكل كل section كوحدة واحدة
+    -->
+    <div class="cards-container">
+
+        <div class="card">
+            <!-- 
+                كان: class="c" على <li>
+                بقى: class="card-title" على <h3>
+                السبب: h3 أصح semantically لعنوان section جوا صفحة
+            -->
+            <h3 class="card-title">1 — Quantities from BIM Model</h3>
+
+            <!-- 
+                كان: class="d"
+                بقى: class="card-desc"
+            -->
+            <p class="card-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Harum distinctio quo commodi. Recusandae ratione a natus iure voluptatum,
+                eos culpa ab aspernatur eum neque corporis!</p>
+
+            <!-- 
+                كان: <a> مباشرة جوا <ol> من غير class
+                بقى: class="card-link"
+                السبب: عشان نتحكم في style الـ links دي بس من غير ما نأثر على links تانية
+            -->
+            <a href="https://app.powerbi.com/..." target="_blank" class="card-link">Dashboard Analysis →</a>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">2 — Digital Change Management · ACC Change Issue</h3>
+            <p class="card-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Harum distinctio quo commodi. Recusandae ratione a natus iure voluptatum,
+                eos culpa ab aspernatur eum neque corporis!</p>
+            <a href="https://app.powerbi.com/..." target="_blank" class="card-link">Dashboard Analysis →</a>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">3 — Tender and IFC Study</h3>
+            <p class="card-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Harum distinctio quo commodi. Recusandae ratione a natus iure voluptatum,
+                eos culpa ab aspernatur eum neque corporis!</p>
+            <a href="https://app.powerbi.com/..." target="_blank" class="card-link">Dashboard Analysis →</a>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">4 — Integration with DC Lookahead · Submittals</h3>
+            <p class="card-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Harum distinctio quo commodi. Recusandae ratione a natus iure voluptatum,
+                eos culpa ab aspernatur eum neque corporis!</p>
+            <a href="https://app.powerbi.com/..." target="_blank" class="card-link">Dashboard Analysis →</a>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">5 — Integration with DC Lookahead · Submittals</h3>
+            <p class="card-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Harum distinctio quo commodi. Recusandae ratione a natus iure voluptatum,
+                eos culpa ab aspernatur eum neque corporis!</p>
+            <a href="https://app.powerbi.com/..." target="_blank" class="card-link">Dashboard Analysis →</a>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">6 — Integration with DC Lookahead · Submittals</h3>
+            <p class="card-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Harum distinctio quo commodi. Recusandae ratione a natus iure voluptatum,
+                eos culpa ab aspernatur eum neque corporis!</p>
+            <a href="https://app.powerbi.com/..." target="_blank" class="card-link">Dashboard Analysis →</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
